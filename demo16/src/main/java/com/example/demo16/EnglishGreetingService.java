@@ -7,6 +7,6 @@ import org.springframework.stereotype.Component;
 public class EnglishGreetingService implements GreetingService {
     @Override
     public String getGreeting() {
-        return "Hello Spring MVC";
+        return "Hello Spring mvc";
     }
 }
