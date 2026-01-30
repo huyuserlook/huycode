@@ -22,7 +22,7 @@ public class ThymeleafController {
                 new Employee(2, "Nguyễn Văn A", 900),
                 new Employee(3, "Trần Thị B", 1100),
                 new Employee(4, "Phạm Mỹ D", 1400),
-                new Employee(5, "Hoàng Văn E", 2000)
+                new Employee(5, "Hoàng Văn E233gir", 2000)
         );
         model.addAttribute("employees", list);
         // Trỏ đến file src/main/resources/templates/list-employees.html
